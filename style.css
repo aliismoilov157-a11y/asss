@@ -1,0 +1,143 @@
+nav ul {
+  text-align: center;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  text-decoration: none;
+}
+nav ul li {
+  list-style: none;
+}
+nav ul li a {
+  text-decoration: none;
+  color: gray;
+  font-size: 20px;
+}
+
+.wapper {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1300px;
+  margin: auto;
+}
+.wapper .card {
+  font-size: 30px;
+}
+.wapper .card button {
+  color: gray;
+  padding: 10px;
+}
+.wapper .card h2 {
+  color: green;
+}
+.wapper .p img {
+  width: 500px;
+  border-radius: 50px;
+}
+
+.ota {
+  margin-top: 100px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 30px;
+}
+.ota .u {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+.ota .u .m {
+  font-size: 64px;
+  font-weight: 600;
+  color: #416b5b;
+  line-height: 1;
+}
+.ota .u .m b h3 {
+  font-size: 32px;
+  font-weight: 400;
+  margin: 0 0 15px;
+}
+.ota .u .m b h3 p {
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 0;
+  color: #555;
+}
+
+.sec {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  color: aqua;
+}
+
+.wapper2 {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  margin-top: 100px;
+}
+.wapper2 .card2 {
+  border-radius: 10px;
+}
+.wapper2 .card2 img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.z {
+  text-align: center;
+  margin-top: 40px;
+  padding: 10px;
+}
+.z .z button {
+  background-color: white;
+  color: gray;
+}
+.z .q {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.z .q .q button {
+  background-color: darkgrey;
+  color: gray;
+}
+
+.oi {
+  display: flex;
+  justify-content: space-around;
+}
+
+.sa {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  text-align: center;
+  padding-left: 30px;
+  margin-top: 50px;
+}
+.sa .span {
+  border: 1px solid black;
+  border-radius: 10px;
+  width: 291px;
+  padding: 7px;
+}
+.sa .span .ispan button {
+  padding: 10px;
+  background-color: white;
+  color: gray;
+  border-radius: 20px;
+}
+
+img {
+  text-align: center;
+  width: 100%;
+}
+
+.pe {
+  margin-top: 100pxin;
+  color: green;
+}/*# sourceMappingURL=style.css.map */
